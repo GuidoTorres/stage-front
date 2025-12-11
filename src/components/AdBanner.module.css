@@ -1,0 +1,10 @@
+.adBanner {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-size: 0.9em;
+  border: 1px solid #555;
+}

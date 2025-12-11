@@ -1,0 +1,90 @@
+.header {
+  background-color: #111;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav a {
+  color: #aaa;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #fff;
+}
+
+.createRoomButton {
+  background-color: #fff;
+  color: #111;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.createRoomButton:hover {
+  background-color: #eee;
+}
+
+.error {
+  color: #ff6b6b;
+  margin-left: 1rem;
+  font-size: 0.9rem;
+}
+
+.languageSwitcher {
+  display: flex;
+  gap: 0.5rem;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 2px;
+  margin-right: 1rem;
+}
+
+.languageSwitcher button {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+  font-weight: bold;
+}
+
+.languageSwitcher button:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.activeLang {
+  background-color: #fff;
+  color: #111;
+  border: none;
+  box-shadow: none;
+}
+
+.languageSwitcher button.activeLang {
+  background-color: #fff;
+  color: #111;
+}
+
+.languageSwitcher button.activeLang:hover {
+  background-color: #fff;
+  color: #111;
+}

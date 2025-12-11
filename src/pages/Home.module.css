@@ -1,0 +1,123 @@
+.container {
+  background-color: #111;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  padding: 0 40px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav a {
+  color: #aaa;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #fff;
+}
+
+.createRoomButton {
+  background-color: #fff;
+  color: #111;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.createRoomButton:hover {
+  background-color: #eee;
+}
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 0;
+}
+
+.hero {
+  max-width: 500px;
+}
+
+.title {
+  font-size: 64px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #aaa;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.button {
+  padding: 15px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.startNow {
+  background-color: #fff;
+  color: #111;
+  border: 1px solid #fff;
+}
+
+.startNow:hover {
+  background-color: transparent;
+  color: #fff;
+}
+
+.join {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+.join:hover {
+  background-color: #333;
+}
+
+.imageWrapper {
+  flex-shrink: 0;
+  margin-left: 40px;
+}
+
+.image {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.error {
+  color: #ff6b6b;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}

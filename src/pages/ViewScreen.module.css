@@ -1,0 +1,175 @@
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition: background-color 0.5s ease;
+  font-family: 'Inter', sans-serif;
+  color: #fff;
+  background-color: #111;
+  width: 100%;
+  align-self: stretch;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #333;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: inherit !important;
+  border-bottom: none !important;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.createRoomButton {
+  background-color: #fff;
+  color: #111;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.createRoomButton:hover {
+  background-color: #eee;
+}
+
+.mainContent {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.timer {
+  font-family: 'Inter', monospace;
+  color: #ffffff;
+  font-size: 20vw;
+  font-weight: bold;
+}
+
+.messageContainer {
+  margin: 0;
+  padding: 0;
+}
+
+.message {
+  font-size: 2.5rem;
+  color: #fff;
+  font-style: italic;
+  font-weight: normal;
+  text-align: center;
+}
+
+.messageLabel {
+  font-size: 1.2rem;
+  color: #bbbbbb;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.blockTitleContainer {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  max-width: 45%; /* Occupy max half width */
+  text-align: left; /* Align text to the left */
+  padding: 0.75rem 1.25rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  z-index: 5; /* Ensure it's above main content */
+}
+
+.blockTitle {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  word-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .timer {
+    font-size: 25vw; /* Adjust font size for smaller screens */
+  }
+
+  .message {
+    font-size: 1.8rem; /* Adjust message font size for smaller screens */
+  }
+
+  .messageContainer {
+    margin-top: 1.5rem; /* Adjust margin */
+    padding: 0.8rem; /* Adjust padding */
+  }
+
+  .blockTitleContainer {
+    top: 0.5rem;
+    left: 0.5rem;
+    max-width: 90%; /* Adjust max-width for small screens */
+    padding: 0.5rem 0.75rem;
+    text-align: center; /* Center on small screens if preferred */
+  }
+
+  .blockTitle {
+    font-size: 1.5rem;
+  }
+}
+
+.bg-default {
+  background-color: #111;
+}
+
+.bg-green {
+  background-color: #2f855a; /* Dark Green */
+}
+
+.bg-yellow {
+  background-color: #d69e2e; /* Dark Yellow */
+}
+
+.bg-red {
+  background-color: #c53030; /* Dark Red */
+}
+
+.error {
+  color: #ff6b6b;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+}
+
+.logoCorner {
+  position: absolute;
+  top: 0.75rem;
+  left: 1rem;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  pointer-events: none;
+}
+
